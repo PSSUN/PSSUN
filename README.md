@@ -32,10 +32,6 @@ class="underline"
  rel="me noopener noreferrer"
  style="vertical-align: top">  
 
-### ⌨️ Actions
-[![PSSUN's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=pssun&theme=react&height=200&days=31)](https://github.com/pssun/github-readme-activity-graph)
-
-
 ### 📱 Social media
 
  - 𝕏 [@Sun_python](https://x.com/Sun_python)
